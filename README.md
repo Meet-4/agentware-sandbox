@@ -86,6 +86,9 @@ output, hash-chain trace verification, and a live kill-switch halt:
 bash scripts/demo.sh
 ```
 
+A recorded end-to-end run (exit 0, 53/53 tests) is in
+[`docs/demo-sh-run.md`](docs/demo-sh-run.md).
+
 See `AGENT.md` for architecture, `SAFETY.md` for the guardrails enforced
 in code, `traces/` for real run logs, `tests/` for trap-pack results.
 
