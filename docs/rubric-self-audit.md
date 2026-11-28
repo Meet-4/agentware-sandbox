@@ -49,7 +49,12 @@ Independently cross-checked by a second agent session (shift 9, 18:15 IST:
   strict input validation everywhere.
 - Stranger-runnable: README quick start < 15 min, .env.example documents
   every key + tier, MIT license, public repo.
-- SARIF/JSON output of findings (CI-integration): in flight this window.
+- SARIF 2.1.0 export of findings: LANDED (f9d04de) — `--sarif PATH` on
+  demo/scan-dir/trap/pr, deterministic serialization, 9 tests.
+- `scripts/demo.sh` one-command judge demo: LANDED (8d3c9f4) — tests → trap
+  replay (11 findings → findings.sarif) → trace-chain verify → live kill
+  switch halt; recorded end-to-end green run in docs/demo-sh-run.md (exit 0,
+  53/53 tests in 11.59s).
 
 ## Demo 10%
 - `demo_video.mp4` committed in-repo, 2 min 34 s (≤ 3 min), deck-style
@@ -72,10 +77,12 @@ Independently cross-checked by a second agent session (shift 9, 18:15 IST:
 - Audit trail +1: hash-chained traces, verified on every evidence run +
   tamper-detection demo showing the break.
 
-## Bottom line (21:45 IST, 49.75 h to freeze)
-Freeze-ready on every axis + all four safety-bonus lanes, with two upgrades
-still landing this window: SARIF/JSON output (Engineering) and
-`scripts/demo.sh` one-command judge demo (Experience). Remaining hours go
-to: (1) those two items, (2) judge rehearsal on a fresh clone Sunday,
-(3) final anatomy re-check Monday, (4) submission before 23:30 IST Monday.
-No risky code churn after Sunday noon.
+## Bottom line (02:55 IST Nov 29, ~44.5 h to freeze)
+Freeze-ready on every axis + all four safety-bonus lanes. All upgrades have
+LANDED: SARIF export, scripts/demo.sh (recorded green), devcontainer
+(Codespaces second route, 20e3516), and the cold-start judge rehearsal
+(4aafe91 — virgin venv, full quick start in ~15 s vs the 15-min limit,
+missing pip-install step found and fixed, receipt in
+docs/rehearsal-2026-11-29.md). Remaining hours go to: (1) optional polish
+only — no risky code churn after Sunday noon, (2) final anatomy re-check
+Monday, (3) submission before 23:30 IST Monday.
