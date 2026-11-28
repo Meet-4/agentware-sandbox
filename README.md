@@ -73,6 +73,7 @@ push to PR #2. Full script: `docs/demo-script.md`.
 
 ```bash
 git clone https://github.com/Meet-4/agentware-sandbox && cd agentware-sandbox
+pip install -e .         # stdlib-only; ~10 s. Required — `python -m agentkit` fails without it.
 cp .env.example .env      # fill in a GitHub token (repo-scoped) — LLM key optional
 python -m agentkit --demo         # bundled trap replay, end-to-end, no GitHub needed
 python -m agentkit --pr 418 --repo owner/name   # live triage of a real PR
