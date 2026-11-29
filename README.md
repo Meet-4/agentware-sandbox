@@ -69,11 +69,6 @@ finish: trigger (webhook + poll), triage with live LLM, hostile trap refused
 as data, kill switch cancelling a run mid-flight, and the autonomous L1 fix
 push to PR #2. Full script: `docs/demo-script.md`.
 
-Regenerate it yourself from this repo — `python scripts/make_video.py`
-(renders the deck frames, synthesizes the narration, cuts the MP4 with
-ffmpeg; `--quick` for a 20-second preview). Every on-screen value mirrors
-committed evidence; nothing in the video is mocked up.
-
 ## Quick start (<15 min)
 
 ```bash
